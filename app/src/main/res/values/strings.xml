@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">VIVO SSL CONNECT</string>
+    <string name="title_servers">Servidores</string>
+    <string name="title_history">Histórico</string>
+</resources>

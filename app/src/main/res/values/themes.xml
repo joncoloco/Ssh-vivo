@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.VivoSSLConnect" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:colorBackground">@color/bg_root</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="colorPrimary">@color/accent_green</item>
+        <item name="colorOnPrimary">#052E16</item>
+        <item name="colorError">@color/accent_red</item>
+        <item name="android:statusBarColor">@color/bg_root</item>
+        <item name="android:navigationBarColor">@color/bg_root</item>
+    </style>
+</resources>
